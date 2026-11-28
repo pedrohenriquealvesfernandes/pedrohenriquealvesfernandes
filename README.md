@@ -2,9 +2,9 @@
 
 ### Sou um entusiasta da análise de dados 
 
-- 🔭 Desenvolvendo **Projetos de análises de dados**
+- 🔭 Desenvolvendo **Projetos de Engenharia de Dados**
 
-- 🌱 Atualmente estou aprendendo sobre **DataBricks e Tableau**
+- 🌱 Atualmente estou aprendendo sobre **DBT, SnowFlake, Airflow e AWS**
 
 - 📫 Entre em contato pelo email **pedrohenriquealvesfernandes02@gmail.com**
 
