@@ -8,9 +8,9 @@
 
 - 📫 Entre em contato pelo email **pedrohenriquealvesfernandes02@gmail.com**
 
-- 👨‍💻 Veja todos os meus projetos em meu portfolio <strong><u><a href="https://github.com/pedrohenriquealvesfernandes?tab=repositories" target="blank">Portfolio</a></u></strong>
+- 👨‍💻 Veja todos os meus projetos em meu portfolio <strong><u><a href="https://github.com/pedrohenriquealvesfernandes?tab=repositories" target="_blank" rel="noopener noreferrer">Portfolio</a></u></strong>
 
-- 📄 Tenha acesso ao meu currículo atualizado <strong><u><a href="https://drive.google.com/drive/folders/1doy1keJISIJnVpi7JYR44VMuRYbI0uUr?usp=sharing" target="blank">Currículo</a></u></strong>
+- 📄 Tenha acesso ao meu currículo atualizado <strong><u><a href="https://drive.google.com/drive/folders/1doy1keJISIJnVpi7JYR44VMuRYbI0uUr?usp=sharing" target="_blank" rel="noopener noreferrer">Currículo</a></u></strong>
 
 <h3 align="left">Redes sociais:</h3>
 <p align="left">
